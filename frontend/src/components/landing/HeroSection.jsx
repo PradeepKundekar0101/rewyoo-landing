@@ -257,7 +257,7 @@ export default function HeroSection() {
 
             <h1
               data-testid="hero-headline"
-              className="text-3xl sm:text-4xl lg:text-[3.5rem] font-black tracking-tighter text-gray-900 leading-[1.1] mb-5 sm:mb-6"
+              className="text-3xl sm:text-4xl lg:text-[3.5rem] font-black tracking-tighter text-gray-900 leading-[1.3] sm:leading-[1.25] lg:leading-[1.3] mb-5 sm:mb-6"
             >
               Discover. Review.
               <br />
