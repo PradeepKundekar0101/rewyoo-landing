@@ -125,8 +125,8 @@ export default function DashboardGrid() {
               What Our Community Says
             </h3>
             <div className="space-y-5">
-              {communityTestimonials.map((t) => (
-                <div key={t.name} className="flex gap-3">
+              {communityTestimonials.map((t, idx) => (
+                <div key={t.name} className="flex gap-3" data-testid={`community-testimonial-${idx}`}>
                   <img
                     src={t.avatar}
                     alt={t.name}
@@ -161,6 +161,7 @@ export default function DashboardGrid() {
                 <div
                   key={c.name}
                   className="flex items-center gap-3 p-3 rounded-xl bg-gray-50/80 hover:bg-orange-50/50 transition-colors"
+                  data-testid={`contributor-${idx}`}
                 >
                   <span
                     className={`text-sm font-bold w-6 text-center shrink-0 ${

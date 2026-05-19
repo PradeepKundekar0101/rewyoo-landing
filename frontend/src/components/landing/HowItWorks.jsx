@@ -48,7 +48,7 @@ export default function HowItWorks() {
           {steps.map((step, idx) => {
             const Icon = step.icon;
             return (
-              <div key={step.num} className="flex items-start lg:items-center gap-4 lg:gap-0 lg:flex-1">
+              <div key={step.num} className="flex items-start lg:items-center gap-4 lg:gap-0 lg:flex-1" data-testid={`step-${step.num}`}>
                 {/* Step content */}
                 <div className="flex flex-col items-center text-center w-full">
                   {/* Number badge */}

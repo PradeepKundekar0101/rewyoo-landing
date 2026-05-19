@@ -30,10 +30,10 @@ export default function StatsBanner() {
           data-testid="stats-row"
           className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-6 mb-12"
         >
-          {stats.map((stat) => {
+          {stats.map((stat, idx) => {
             const Icon = stat.icon;
             return (
-              <div key={stat.label} className="flex items-center gap-3">
+              <div key={stat.label} className="flex items-center gap-3" data-testid={`stat-item-${idx}`}>
                 <div className="w-11 h-11 bg-orange-50 rounded-full flex items-center justify-center shrink-0">
                   <Icon size={20} className="text-[#F05A28]" />
                 </div>
