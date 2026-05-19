@@ -1,0 +1,97 @@
+{
+  "theme": "light",
+  "archetype": "3 (Pastel & Soft) / SaaS Modern",
+  "domain": "Review/Community Platform",
+  "colors": {
+    "primary": "#F05A28",
+    "primary_hover": "#D94B1F",
+    "background_main": "#FFFFFF",
+    "background_surface": "#F9FAFB",
+    "background_surface_alt": "#F3F4F6",
+    "text_primary": "#111827",
+    "text_secondary": "#4B5563",
+    "text_tertiary": "#9CA3AF",
+    "border_light": "#E5E7EB",
+    "accent_orange": "#F05A28",
+    "accent_orange_light": "#FEF2F2"
+  },
+  "typography": {
+    "font_family": "Inter, sans-serif",
+    "headings": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl font-black tracking-tighter text-gray-900",
+      "h2": "text-3xl sm:text-4xl font-bold tracking-tight text-gray-900",
+      "h3": "text-xl sm:text-2xl font-bold tracking-tight text-gray-900",
+      "h4": "text-lg font-semibold text-gray-900"
+    },
+    "body": "text-base text-gray-600 leading-relaxed",
+    "small": "text-sm text-gray-500",
+    "overline": "uppercase text-xs font-bold tracking-[0.2em] text-gray-500"
+  },
+  "layout": {
+    "container_padding": "px-4 sm:px-6 lg:px-8",
+    "section_spacing": "py-20 sm:py-24",
+    "bento_grid": "grid grid-cols-1 md:grid-cols-12 gap-6",
+    "border_radius": {
+      "card": "rounded-2xl",
+      "button": "rounded-full",
+      "tag": "rounded-full"
+    },
+    "shadows": {
+      "soft": "shadow-[0_8px_30px_rgb(0,0,0,0.04)]",
+      "medium": "shadow-[0_8px_30px_rgb(0,0,0,0.08)]",
+      "floating": "shadow-[0_20px_50px_rgb(0,0,0,0.1)]"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#F05A28] hover:bg-[#D94B1F] text-white rounded-full px-6 py-3 font-semibold transition-colors",
+      "secondary": "bg-white hover:bg-gray-50 text-gray-900 border border-gray-200 rounded-full px-6 py-3 font-semibold transition-colors shadow-sm",
+      "outline": "border-2 border-gray-200 hover:border-[#F05A28] hover:text-[#F05A28] rounded-full px-6 py-3 font-semibold transition-colors"
+    },
+    "cards": "bg-white rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-gray-100 p-6 md:p-8 hover:-translate-y-1 transition-transform duration-300",
+    "pills": "inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-gray-100 text-gray-800",
+    "header": "sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-gray-100",
+    "footer": "bg-gray-50 pt-16 pb-8 border-t border-gray-100"
+  },
+  "image_urls": {
+    "avatars": [
+      "https://images.unsplash.com/photo-1564564244660-5d73c057f2d2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNDR8MHwxfHNlYXJjaHw0fHxzbWlsaW5nJTIwcGVyc29uJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzc5MTg4MTAyfDA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1662850886700-4ec19bd30d11?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNDR8MHwxfHNlYXJjaHwzfHxzbWlsaW5nJTIwcGVyc29uJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzc5MTg4MTAyfDA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1580489944761-15a19d654956?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNDR8MHwxfHNlYXJjaHwxfHxzbWlsaW5nJTIwcGVyc29uJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzc5MTg4MTAyfDA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1625241152315-4a698f74ceb7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNDR8MHwxfHNlYXJjaHwyfHxzbWlsaW5nJTIwcGVyc29uJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzc5MTg4MTAyfDA&ixlib=rb-4.1.0&q=85",
+      "https://images.pexels.com/photos/30735125/pexels-photo-30735125.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/30034933/pexels-photo-30034933.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ],
+    "categories": [
+      "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjd8MHwxfHNlYXJjaHwzfHxtb2Rlcm4lMjB0ZWNobm9sb2d5JTIwc29mdHdhcmV8ZW58MHx8fHwxNzc5MTg4MTAyfDA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1563013544-824ae1b704d3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzN8MHwxfHNlYXJjaHwzfHxlY29tbWVyY2UlMjBzaG9wcGluZ3xlbnwwfHx8fDE3NzkxODgxMDN8MA&ixlib=rb-4.1.0&q=85"
+    ],
+    "logos": {
+      "Google": "https://logo.clearbit.com/google.com",
+      "Microsoft": "https://logo.clearbit.com/microsoft.com",
+      "Infosys": "https://logo.clearbit.com/infosys.com",
+      "Amazon": "https://logo.clearbit.com/amazon.com",
+      "TCS": "https://logo.clearbit.com/tcs.com",
+      "Wipro": "https://logo.clearbit.com/wipro.com",
+      "IBM": "https://logo.clearbit.com/ibm.com",
+      "Flipkart": "https://logo.clearbit.com/flipkart.com",
+      "PhonePe": "https://logo.clearbit.com/phonepe.com"
+    }
+  },
+  "instructions_to_main_agent": [
+    "Build a completely static landing page (no functional React states for forms, strictly static display) for 'Rewyoo'.",
+    "Use ONLY Inter font across the entire site as explicitly requested by the user, overwriting normal E1 font rules.",
+    "Hero Section: Needs floating UI cards showing fake reviews or stats (use soft shadows).",
+    "Trust Banner: Display actual company logos provided in image_urls.logos. Use CSS filter grayscale if needed for visual harmony.",
+    "How Rewyoo Works: A step-by-step section (1,2,3).",
+    "Explore Cards: Grid of categories (Software, Ecommerce, etc.).",
+    "Bottom Dashboard Grid: Bento-style grid with 'Trending Reviews', 'Community Says', and 'Top Contributors'. Use the avatar URLs provided.",
+    "CTA Banner: Vibrant Orange (#F05A28) background with white text encouraging signup.",
+    "Footer: Standard multi-column footer.",
+    "All buttons should be pill-shaped (rounded-full).",
+    "Enforce generous spacing (py-20, gap-8) and use Tailwind for layout.",
+    "CRITICAL: All interactive and key informational elements MUST include a `data-testid` attribute (e.g., data-testid='hero-cta-button').",
+    "Do NOT use lucide-react unless necessary; use heroicons/react or phosphor-icons if you need simple SVG icons, but lucide is acceptable if already in the environment.",
+    "Make sure to use HTML/Tailwind for layout, avoid complex Shadcn structural components for the marketing sections."
+  ]
+}
