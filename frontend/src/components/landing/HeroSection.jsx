@@ -239,25 +239,25 @@ const JoinAsCard = () => (
 export default function HeroSection() {
   return (
     <section data-testid="hero-section" className="bg-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-20">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 lg:py-20">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-8 items-center">
           {/* Left Column */}
           <div>
             <div
               data-testid="hero-badge"
-              className="inline-flex items-center gap-2 px-4 py-2 bg-orange-50 border border-orange-100 rounded-full mb-6"
+              className="inline-flex items-center gap-2 px-3 sm:px-4 py-2 bg-orange-50 border border-orange-100 rounded-full mb-6"
             >
               <span className="text-[#F05A28]">
                 <Award size={16} />
               </span>
-              <span className="text-sm font-medium text-gray-700">
+              <span className="text-xs sm:text-sm font-medium text-gray-700">
                 A Place Where Education, Careers & Experiences Meet
               </span>
             </div>
 
             <h1
               data-testid="hero-headline"
-              className="text-4xl sm:text-5xl lg:text-[3.5rem] font-black tracking-tighter text-gray-900 leading-[1.1] mb-6"
+              className="text-3xl sm:text-4xl lg:text-[3.5rem] font-black tracking-tighter text-gray-900 leading-[1.1] mb-5 sm:mb-6"
             >
               Discover. Review.
               <br />
@@ -274,7 +274,7 @@ export default function HeroSection() {
             </p>
 
             {/* Category Chips */}
-            <div className="flex flex-wrap gap-3 mb-8" data-testid="hero-category-chips">
+            <div className="flex flex-col sm:flex-row flex-wrap gap-3 mb-8" data-testid="hero-category-chips">
               {[
                 { icon: Building2, label: "Institutes", sub: "Explore & Review" },
                 { icon: Briefcase, label: "Companies", sub: "Workplace Insights" },
@@ -282,7 +282,7 @@ export default function HeroSection() {
               ].map(({ icon: Icon, label, sub }) => (
                 <div
                   key={label}
-                  className="flex items-center gap-3 px-4 py-3 bg-gray-50 border border-gray-100 rounded-xl hover:border-orange-200 hover:bg-orange-50/50 transition-colors cursor-pointer"
+                  className="flex items-center gap-3 px-4 py-2.5 sm:py-3 bg-gray-50 border border-gray-100 rounded-xl hover:border-orange-200 hover:bg-orange-50/50 transition-colors cursor-pointer"
                 >
                   <div className="w-9 h-9 bg-orange-50 rounded-lg flex items-center justify-center">
                     <Icon size={18} className="text-[#F05A28]" />
@@ -296,16 +296,16 @@ export default function HeroSection() {
             </div>
 
             {/* CTA Buttons */}
-            <div className="flex flex-wrap gap-3 mb-8" data-testid="hero-cta-buttons">
+            <div className="flex flex-col sm:flex-row gap-3 mb-8" data-testid="hero-cta-buttons">
               <button
                 data-testid="hero-cta-get-started"
-                className="px-7 py-3.5 bg-[#F05A28] hover:bg-[#D94B1F] text-white rounded-full font-semibold text-sm transition-colors shadow-lg shadow-orange-200/50"
+                className="px-7 py-3.5 bg-[#F05A28] hover:bg-[#D94B1F] text-white rounded-full font-semibold text-sm transition-colors shadow-lg shadow-orange-200/50 w-full sm:w-auto"
               >
                 Get Started For Free
               </button>
               <button
                 data-testid="hero-cta-explore"
-                className="px-7 py-3.5 border-2 border-gray-200 hover:border-[#F05A28] hover:text-[#F05A28] text-gray-700 rounded-full font-semibold text-sm transition-colors"
+                className="px-7 py-3.5 border-2 border-gray-200 hover:border-[#F05A28] hover:text-[#F05A28] text-gray-700 rounded-full font-semibold text-sm transition-colors w-full sm:w-auto"
               >
                 Explore Reviews
               </button>

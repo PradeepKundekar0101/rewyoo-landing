@@ -39,11 +39,11 @@ const cards = [
 
 export default function ExploreSection() {
   return (
-    <section data-testid="explore-section" className="bg-[#F9FAFB] py-20 sm:py-24">
+    <section data-testid="explore-section" className="bg-[#F9FAFB] py-16 sm:py-20 lg:py-24">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <h2
           data-testid="explore-title"
-          className="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 text-center mb-14"
+          className="text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-gray-900 text-center mb-10 sm:mb-14"
         >
           Explore On <span className="text-[#F05A28]">Rewyoo</span>
         </h2>
@@ -86,7 +86,7 @@ export default function ExploreSection() {
                 </div>
 
                 {/* Image */}
-                <div className="absolute bottom-0 right-0 w-40 h-40 md:w-48 md:h-48">
+                <div className="absolute bottom-0 right-0 w-32 h-32 sm:w-40 sm:h-40 md:w-48 md:h-48">
                   <img
                     src={card.image}
                     alt={card.title}

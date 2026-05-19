@@ -77,7 +77,7 @@ const topContributors = [
 
 export default function DashboardGrid() {
   return (
-    <section data-testid="dashboard-grid" className="bg-white py-20 sm:py-24">
+    <section data-testid="dashboard-grid" className="bg-white py-16 sm:py-20 lg:py-24">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {/* Trending Reviews */}

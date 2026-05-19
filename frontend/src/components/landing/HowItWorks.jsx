@@ -35,20 +35,20 @@ const steps = [
 
 export default function HowItWorks() {
   return (
-    <section data-testid="how-it-works" className="bg-white py-20 sm:py-24">
+    <section data-testid="how-it-works" className="bg-white py-16 sm:py-20 lg:py-24">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <h2
           data-testid="how-it-works-title"
-          className="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 text-center mb-16"
+          className="text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-gray-900 text-center mb-10 sm:mb-16"
         >
           How <span className="text-[#F05A28]">Rewyoo</span> Works
         </h2>
 
-        <div className="flex flex-col lg:flex-row items-start lg:items-start justify-center gap-8 lg:gap-0">
+        <div className="flex flex-col lg:flex-row items-center lg:items-start justify-center gap-10 lg:gap-0">
           {steps.map((step, idx) => {
             const Icon = step.icon;
             return (
-              <div key={step.num} className="flex items-start lg:items-center gap-4 lg:gap-0 lg:flex-1" data-testid={`step-${step.num}`}>
+              <div key={step.num} className="flex flex-col items-center lg:flex-1" data-testid={`step-${step.num}`}>
                 {/* Step content */}
                 <div className="flex flex-col items-center text-center w-full">
                   {/* Number badge */}
@@ -61,7 +61,7 @@ export default function HowItWorks() {
                     </div>
                   </div>
                   <h3 className="text-sm font-bold text-gray-900 mb-1">{step.title}</h3>
-                  <p className="text-xs text-gray-500 max-w-[160px] leading-relaxed">
+                  <p className="text-xs text-gray-500 max-w-[180px] leading-relaxed">
                     {step.desc}
                   </p>
                 </div>
